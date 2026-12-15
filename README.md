@@ -19,3 +19,9 @@ The project file was called Regular FExpert.csproj. The archive uses the origina
 The first commit is a reconstructed snapshot. Its author date comes from the last application source edit in the backup. The commit was created during the 2026 recovery. Visual Studio resource and settings inputs that could not be recovered were omitted. Generated C# settings are retained.
 
 Archived by Robert O’Leary in 2026. MIT licence for the project code. Third-party libraries retain their own licences.
+
+## Windows preview
+
+![RegExpert running on Windows with sample text and expanded capture groups.](docs/preview.png)
+
+RegExpert running on Windows with sample text and expanded capture groups.
